@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="hotel-mgmt">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/HotelMS.jar!/" />
+      <root url="jar://$PROJECT_DIR$/sqlite-jdbc.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
